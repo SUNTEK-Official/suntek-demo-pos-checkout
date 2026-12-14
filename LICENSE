@@ -1,0 +1,32 @@
+SUNTEK Commercial Software Demo License
+
+Copyright (c) 2026 SUNTEK Technology Co., Ltd. All rights reserved.
+
+This software demonstration package ("Software"), including signed Android APK binaries,
+compiled Windows desktop demonstration archives published via GitHub Releases, and
+accompanying documentation provided in this repository, is the proprietary intellectual
+property of SUNTEK Technology Co., Ltd. ("SUNTEK").
+
+1. Grant of License
+SUNTEK grants Licensee a limited, non-exclusive, non-transferable, revocable license to
+download, install, and run the compiled SUNTEK POS & Kiosk Checkout demo releases solely
+for evaluation, integration testing, and demonstration on genuine SUNTEK commercial
+hardware terminals.
+
+2. Restrictions
+Licensee shall NOT:
+(a) reverse engineer, decompile, disassemble, or attempt to derive the source code or
+    proprietary protocols of any closed-source SUNTEK components in this Software;
+(b) use, port, or redistribute the Software to operate on non-SUNTEK hardware;
+(c) redistribute modified packages under the SUNTEK name or alter any SUNTEK copyright,
+    trademark, or proprietary notice.
+
+3. Bundled Third-Party Software
+Any third-party open-source runtime components packaged inside distributed binary releases
+remain governed by their respective open-source licenses as documented in
+THIRD_PARTY_NOTICES.md.
+
+4. Disclaimer of Warranty
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT.
